@@ -26,19 +26,6 @@ Exploratory analysis of revenue, cost and profit across 50 BrewBite outlets in B
 - **Risk:** 8 outlets had at least one loss-making month.
 - **Relationships:** Orders track footfall (r = 0.97). Marketing spend correlates with revenue (r = 0.81), which does not show causation.
 
-## Charts
-
-### Revenue and profit trends
-![Monthly revenue](images/monthly_revenue.png)
-![Monthly profit](images/monthly_profit.png)
-
-### Where the money comes from and goes
-![Revenue share by zone](images/revenue_by_zone.png)
-![Cost distribution](images/cost_distribution.png)
-
-### Store formats and top outlets
-![Profit by store format](images/profit_by_format.png)
-![Top 10 outlets by profit](images/top_10_outlets.png)
 
 ## Dataset
 `data/franchise_bangalore_profit.csv` has 1,000 rows and 21 columns, one row per outlet per month, with no missing values or duplicate rows.
